@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QY9SGHETB4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QY9SGHETB4');
+  </script>
+
+  <!-- Travelpayouts Drive Monetization & Verification -->
+  <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab", "2");
+      script.src = 'https://emrld.ltd/NJE4MjU5.js?t=618259';
+      document.head.appendChild(script);
+  })();
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dubai Air Taxi Stations &amp; Vertiports Map (DXB, Marina, Downtown, Palm) | Dubai Skyports</title>
+  <meta name="description" content="Locations, Metro connections, and construction status of Dubai's 4 air taxi vertiport stations: ADCB Skyport at DXB (VDX), Dubai Marina (VMR), Downtown Dubai Mall, and Palm Jumeirah." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://www.dubaiskyports.com/dubai-vertiport-stations/" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #060B19; color: #F8FAFC; }
+    .glass-card { background: rgba(13, 21, 40, 0.88); backdrop-filter: blur(12px); border: 1px solid rgba(56, 189, 248, 0.18); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <header class="sticky top-0 z-40 glass-card border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="https://www.dubaiskyports.com/" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center font-mono font-bold text-slate-950 text-sm">DS</span>
+        <span class="font-bold tracking-tight text-white">Dubai Skyports</span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300">
+        <a href="https://www.dubaiskyports.com/dubai-air-taxi-routes/" class="hover:text-cyan-400 transition-colors">Routes</a>
+        <a href="https://www.dubaiskyports.com/dubai-air-taxi-booking-price/" class="hover:text-cyan-400 transition-colors">Booking &amp; Prices</a>
+        <a href="https://www.dubaiskyports.com/" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500/25 transition-colors">Fare Calculator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+
+    <section class="space-y-4">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono text-xs">
+        <span>SKYPORTS INFRASTRUCTURE &amp; RTA NETWORK</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+        Dubai Air Taxi Stations: <span class="text-cyan-400">All 4 Vertiport Locations &amp; Metro Links</span>
+      </h1>
+      <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+        Developed by Skyports Infrastructure in partnership with Dubai’s Roads and Transport Authority (RTA), two GCAA-certified vertiports are already operational for flight trials as of December 2026, with two more expanding the urban network in 2027.
+      </p>
+    </section>
+
+    <!-- 4 Vertiport Station Cards -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Station 1 -->
+      <div class="glass-card rounded-2xl p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">COMPLETED &amp; GCAA-CERTIFIED</span>
+          <span class="font-mono text-xs text-slate-400">CODE: VDX</span>
+        </div>
+        <h2 class="text-xl font-bold text-white">1. Dubai International Airport (ADCB Skyport VDX)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          A four-storey, 3,100-square-metre flagship vertiport located directly at DXB with two take-off/landing pads, high-speed liquid-cooled eVTOL chargers, passenger lounges, and a dedicated suitcase transfer room.
+        </p>
+        <ul class="text-xs text-slate-400 space-y-1 pt-2 border-t border-slate-800">
+          <li><strong class="text-slate-200">Transit Link:</strong> Direct access to DXB Terminals 1 &amp; 3 and Dubai Metro Red Line.</li>
+          <li><strong class="text-slate-200">Milestone:</strong> Hosted the inaugural Dec 14, 2026 piloted network flight to Marina.</li>
+        </ul>
+      </div>
+
+      <!-- Station 2 -->
+      <div class="glass-card rounded-2xl p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">COMPLETED &amp; GCAA-CERTIFIED</span>
+          <span class="font-mono text-xs text-slate-400">CODE: VMR</span>
+        </div>
+        <h2 class="text-xl font-bold text-white">2. Dubai Marina Vertiport (VMR)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Certified by the GCAA in November 2026 and engineered to handle up to 21,000 landings and 84,000 passengers annually, serving Dubai Marina, JBR, Dubai Media City, and Dubai Internet City.
+        </p>
+        <ul class="text-xs text-slate-400 space-y-1 pt-2 border-t border-slate-800">
+          <li><strong class="text-slate-200">Exact Location:</strong> Adjacent to American University in Dubai (AUD).</li>
+          <li><strong class="text-slate-200">Transit Link:</strong> Short walk to Al Fardan Exchange Metro Station &amp; Dubai Tram.</li>
+        </ul>
+      </div>
+
+      <!-- Station 3 -->
+      <div class="glass-card rounded-2xl p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-mono px-2.5 py-1 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">UNDER CONSTRUCTION</span>
+          <span class="font-mono text-xs text-slate-400">TARGET: MID-2027</span>
+        </div>
+        <h2 class="text-xl font-bold text-white">3. Downtown Dubai (Dubai Mall / Zabeel Area)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Positioned in the Dubai Mall Zabeel parking zone to give business travelers and visitors rapid aerial access to Burj Khalifa, DIFC, and Downtown Dubai hotels.
+        </p>
+        <ul class="text-xs text-slate-400 space-y-1 pt-2 border-t border-slate-800">
+          <li><strong class="text-slate-200">Flight Time from DXB:</strong> ~6–8 minutes vs. 25–35 minutes by road.</li>
+          <li><strong class="text-slate-200">Transit Link:</strong> Air-conditioned link bridge to Burj Khalifa / Dubai Mall Metro.</li>
+        </ul>
+      </div>
+
+      <!-- Station 4 -->
+      <div class="glass-card rounded-2xl p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300 border border-slate-700">SITE FINALIZING</span>
+          <span class="font-mono text-xs text-slate-400">PHASE 1 EXPANSION</span>
+        </div>
+        <h2 class="text-xl font-bold text-white">4. Palm Jumeirah / Coastal Resort Hub</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Initial RTA master plans highlighted Atlantis The Royal on Palm Jumeirah as the fourth coastal resort hub, with the RTA finalizing the exact fourth station location ahead of full network rollout.
+        </p>
+        <ul class="text-xs text-slate-400 space-y-1 pt-2 border-t border-slate-800">
+          <li><strong class="text-slate-200">Flight Time from DXB:</strong> ~10–12 minutes over the Arabian Gulf coastline.</li>
+          <li><strong class="text-slate-200">Future Intercity Link:</strong> Proposed corridor to Marina Mall in Abu Dhabi (~30 mins).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Stay & Sightseeing Affiliate Banner -->
+    <section class="rounded-2xl bg-gradient-to-r from-cyan-950/90 via-slate-900 to-blue-950/90 border border-cyan-500/30 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="space-y-2 max-w-xl">
+        <span class="text-xs font-mono uppercase tracking-wider text-cyan-400">Plan Your Dubai Stay</span>
+        <h2 class="text-xl font-bold text-white">Explore Dubai Marina &amp; Palm Jumeirah Experiences</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Book sightseeing helicopter tours departing near Dubai Marina &amp; Palm Jumeirah, or reserve Burj Khalifa &amp; Marina yacht experiences in advance.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto shrink-0">
+        <a href="https://www.getyourguide.com/dubai-l173/helicopter-tours-tc39/" target="_blank" rel="noopener sponsored" class="px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm text-center transition-colors">
+          View Dubai Aerial &amp; Helicopter Tours →
+        </a>
+        <a href="https://www.welcomepickups.com/dubai/" target="_blank" rel="noopener sponsored" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold text-sm text-center transition-colors">
+          Book DXB to Marina Chauffeur →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800 mt-auto py-8 text-xs text-slate-400">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>
+        <p class="text-slate-300 font-medium">© 2026 Dubaiskyports.com. All rights reserved.</p>
+        <p class="text-[11px] text-slate-500 mt-1">Independent Multimodal Transit Information Portal. Not affiliated with RTA, Joby Aviation, or Skyports Infrastructure.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 font-mono text-[11px]">
+        <a href="https://www.dubaiskyports.com/" class="text-slate-300 hover:text-cyan-400">Home</a>
+        <a href="https://www.dubaiskyports.com/dubai-air-taxi-routes/" class="text-slate-300 hover:text-cyan-400">Air Taxi Routes</a>
+        <a href="https://www.dubaiskyports.com/dubai-air-taxi-booking-price/" class="text-slate-300 hover:text-cyan-400">Booking &amp; Prices</a>
+        <a href="mailto:info@dubaiskyports.com" class="text-cyan-400 hover:underline">info@dubaiskyports.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
